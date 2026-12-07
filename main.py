@@ -1,7 +1,7 @@
-getal1 =int(input("voer een getal in: "))
-getal2 =int(input("voer nog een getal in: "))
+getal1 =int(input("Voer het eerste getal in: "))
+getal2 =int(input("Voer het tweede getal getal in: "))
 
-print(getal1 + getal2)
-print(getal1 - getal2)
-print(getal1 * getal2)
-print(getal1 / getal2)
+print("Plus:", getal1 + getal2)
+print("Min:", getal1 - getal2)
+print("Vermedigvuldigen:", getal1 * getal2)
+print("Delen:", getal1 / getal2)
